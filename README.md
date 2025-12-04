@@ -1,6 +1,6 @@
 # Trabalho DevOps - 2ª Avaliação de Aprendizagem
 
-**Aluno:** João Pedro Balduino Leitão
+**Dupla:** João Pedro Balduino Leitão e José Alves Lima Neto
 
 ## 📋 Sobre o Projeto
 
